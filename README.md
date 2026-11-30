@@ -145,13 +145,6 @@ I installed the parts in the following order:
 5. **PCB:** The PCB is fixed to the base using two M2×10 screws that go into the mounting nuts. The USB-C connector should face the side opening.
 6. **Wiring:** Finally, the cables are connected and the electronics are tested before closing the case.
 
-
-## Everyday Use
-
-Mimo can be turned on and off using the physical switch. The USB-C port can also be used to upload new firmware without opening the case, as long as the port is accessible.
-
-Once it is running, just touch the sensor to switch between the different modes.
-
 ## Future Improvements
 
 There are still a few things I would like to add or improve:
@@ -163,10 +156,6 @@ There are still a few things I would like to add or improve:
 - More sound effects
 - Sleep and wake animations
 - Some extra interactive features
-
-## Project Status
-
-Mimo is an ongoing project. The PCB, enclosure and basic firmware features have been developed, but there are still things I want to improve. I plan to keep working on the animations, sounds and overall design.
 
 ## License
 
