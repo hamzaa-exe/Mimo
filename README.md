@@ -145,13 +145,6 @@ I installed the parts in the following order:
 5. **PCB:** The PCB is fixed to the base using two M2×10 screws that go into the mounting nuts. The USB-C connector should face the side opening.
 6. **Wiring:** Finally, the cables are connected and the electronics are tested before closing the case.
 
-### 3D Printing
-
-The enclosure parts were designed in Fusion 360 for 3D printing. The shell and base are separate parts, which makes assembly and maintenance easier.
-
-The print-plate layout is shown below.
-
-![Mimo production print plate](productionFocused_iso.png)
 
 ## Everyday Use
 
