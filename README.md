@@ -1,4 +1,4 @@
-# Mimo 🤖
+# Mimo 
 
 Mimo is a small desktop robot that I have been working on using the Seeed Studio XIAO ESP32-S3. The idea was to make a little robot that can show different expressions and do some basic things like displaying time and weather.
 
