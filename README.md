@@ -5,6 +5,8 @@ Mimo is a small desktop robot that I have been working on using the Seeed Studio
 I designed the PCB in KiCad and made the enclosure in Fusion 360. It also has an OLED display, a touch sensor, a speaker and Wi-Fi connectivity. Most of the work involved designing the electronics, making everything fit inside the case and getting the different features working together.
 
 ## Design and Development
+<img width="663" height="567" alt="Capture" src="https://github.com/user-attachments/assets/d377457b-5b6c-4605-8239-8157cf274c24" />
+
 
 <img width="1029" height="394" alt="Mimo schematic" src="https://github.com/user-attachments/assets/add99e50-c9e0-4e2b-8fdd-ad9473f4257e" />
 
